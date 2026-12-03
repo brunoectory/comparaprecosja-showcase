@@ -12,6 +12,12 @@
 
 ---
 
+## 📸 Visão Geral em Produção
+
+![Página Inicial — Compara Preços Já](./docs/home.jpg)
+
+---
+
 ## 🎯 O Problema e a Solução
 
 Comprar online hoje exige abrir várias abas, lidar com anúncios irrelevantes (como acessórios baratos poluindo buscas de menor preço) e acompanhar oscilações diárias de valor.
