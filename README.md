@@ -14,7 +14,11 @@
 
 ## 📸 Visão Geral em Produção
 
+### Página Inicial e Catálogo Oficial (+109 mil ofertas)
 ![Página Inicial — Compara Preços Já](./docs/home.jpg)
+
+### Busca Real Ordenada por Menor Preço + Atalhos Multiloja
+![Busca em Produção — Compara Preços Já](./docs/busca-parafusadeira.jpg)
 
 ---
 
